@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://7777777777777777777777777777777777769.github.io/draw-tool-yey/sitemap.xml
